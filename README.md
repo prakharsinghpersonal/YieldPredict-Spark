@@ -1,0 +1,1 @@
+# YieldPredict-Spark\n\n**YieldPredict: Distributed Fine-Tuning - Distributed data preprocessing pipeline in Databricks using Apache Spark for BERT fine-tuning.**\n\n## Tech Stack\n- Python\n- Apache Spark\n- Databricks\n- BERT\n
